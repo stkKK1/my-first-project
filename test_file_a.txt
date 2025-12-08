@@ -1,1 +1,2 @@
 Initial content A
+Change in new_branch_1

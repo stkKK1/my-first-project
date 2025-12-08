@@ -1,7 +1,2 @@
-Initial content A
-<<<<<<< HEAD
 Changes in main branch
-=======
-Change in new_branch_1
-New changes in new_branch_1
->>>>>>> new_branch_1
+

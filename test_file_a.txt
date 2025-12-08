@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 Changes in master branch
 New changes in new_branch_1
 =======
@@ -18,3 +19,7 @@ Change in new_branch_1
 New changes in new_branch_1
 >>>>>>> new_branch_1
 >>>>>>> 0f1d77c7876b753c71c74d276de415ec07f2bbdb
+=======
+Changes in main branch
+
+>>>>>>> 7edad471401c5d30bd46f5c24f6af1dc1ee0097d

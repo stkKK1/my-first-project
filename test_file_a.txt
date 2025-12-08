@@ -3,9 +3,18 @@ Changes in master branch
 New changes in new_branch_1
 =======
 Initial content A
+<<<<<<< HEAD
 Change in new_branch_1
 <<<<<<< HEAD
 >>>>>>> 375a5e5 (Modify test_file_a.txt and add test_file_b.txt)
 =======
 New changes in new_branch_1
 >>>>>>> e4b9ce2 (New changes in test_file_a.txt from new_branch_1)
+=======
+<<<<<<< HEAD
+Changes in main branch
+=======
+Change in new_branch_1
+New changes in new_branch_1
+>>>>>>> new_branch_1
+>>>>>>> 0f1d77c7876b753c71c74d276de415ec07f2bbdb
